@@ -31,10 +31,21 @@ the emissions produced by burning aviation fuel during a flight; and the
 well-to-wake (WTW) value, which is the combination of the first two, for a more
 holistic view of the climate impact.
 
+In addition to emission estimates and the matched calculation tier, the API also
+provides calculation metadata (`Scope3EmissionsMetadata`) via
+`computeScope3DetailedFlightEmissions`, including factor-level data provenance
+(`EmissionsProvenance`) and direct links to the
+[travelimpactmodel.org](https://travelimpactmodel.org) Emissions Calculator
+(`timWebsiteEmissionsCalculatorUrl`) for auditability and transparency.
+
 ### API Access
 
 Please refer to the API documentation for
-[`computeScope3FlightEmissions` in the Travel Impact Model API website](https://developers.google.com/travel/impact-model/docs/reference/rest/v1/flights/computeScope3FlightEmissions).
+[`computeScope3FlightEmissions`](https://developers.google.com/travel/impact-model/docs/reference/rest/v1/flights/computeScope3FlightEmissions)
+and
+[`computeScope3DetailedFlightEmissions`](https://developers.google.com/travel/impact-model/docs/reference/rest/v1/flights/computeScope3DetailedFlightEmissions)
+in the
+[Travel Impact Model API website](https://developers.google.com/travel/impact-model).
 
 ## Methodology
 
