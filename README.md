@@ -539,6 +539,9 @@ pollutants (SLCPs) generated during flight operation, specifically nitrogen
 oxides (NOₓ), non-volatile particulate matter (nvPM), water vapor (H₂O), and
 sulfur oxides (SOₓ). These non-CO₂ species contribute to atmospheric warming or
 cooling and air quality impacts depending on altitude and ambient conditions.
+For full methodological details, see the
+[Incorporating Short-Lived Climate Pollutants](https://travelimpactmodel.org/static/media/tim_short_lived_climate_pollutants.pdf)
+technical brief.
 
 Emissions of SOₓ, H₂O and NOₓ are calculated using aircraft-specific emission
 factors derived from the
@@ -630,7 +633,9 @@ doesn't break down SAF use by airline or flight, so the reduction is applied
 uniformly to all flights departing airports covered by an applied mandate.
 
 The TIM recognizes government SAF mandates in two stages, as decided by the TIM
-Advisory Committee:
+Advisory Committee (see the
+[Guidelines for SAF Inclusion](https://travelimpactmodel.org/static/media/tim_saf_inclusion_guidelines.pdf)
+technical brief for the full criteria and methodology):
 
 1.  **Recognized:** A mandate is listed in this documentation once it meets the
     TIM's recognition criteria. Recognized mandates don't change emission
