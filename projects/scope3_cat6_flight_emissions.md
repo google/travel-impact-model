@@ -84,7 +84,7 @@ monthly actuals load factor data was used when available.
 
 ### Airport emissions
 
-The TIM estimates flight emissions only, but ISO 14083 recommends including the
+The TIM estimates flight emissions only, but ISO 14083 requires including the
 airport emissions. Please follow the guidance as defined in [Travel Impact Model Airport Emissions](https://github.com/google/travel-impact-model#airport-emissions).
 
 ## Usage
@@ -151,7 +151,7 @@ figures generated using TIM data.
 The distance provided for Tier 3 calculations should be the Great Circle
 Distance (GCD). You should not add any correction factors to this distance, as
 TIM's emission factors already incorporate necessary adjustments
-([see documentation for the main model](https://github.com/google/travel-impact-model?tab=readme-ov-file#distance-adjustment)).
+([see documentation for the main model](https://github.com/google/travel-impact-model/tree/edcf2e9689830708065a24d53489b905699c992b#distance-adjustment)).
 If you do not have distance information for a trip, it cannot be processed with
 this dataset[^2].
 
